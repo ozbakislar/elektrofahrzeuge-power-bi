@@ -6,20 +6,19 @@ Bu proje, ABD genelindeki elektrikli araç verilerini görselleştiren ve analiz
 
 ## 📸 Ekran Görüntüsü
 
-!\[](1.png)
+![](1.png)
 
 ## 🛠️ Kullanılan Araçlar
 
-* **Power BI Desktop**
-* **DAX**
-* **Power Query**
+- **Power BI Desktop**
+- **DAX**
+- **Power Query**
 
 ## 📧 İletişim
 
 **Süha Çağrı Özbakışlar**
 
-[!\[LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/ozbakislar)
-[!\[GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)](https://www.github.com/ozbakislar)
-[!\[Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)](https://www.kaggle.com/ozbakislar)
-[!\[Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)](https://public.tableau.com/app/profile/ozbakislar)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozbakislar)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/ozbakislar)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ozbakislar)
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/ozbakislar)
