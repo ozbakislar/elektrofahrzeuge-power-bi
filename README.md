@@ -4,7 +4,7 @@
 
 Dieses Projekt ist ein interaktives Power BI Dashboard, das Elektrofahrzeugdaten aus den USA visualisiert und analysiert. Ziel war es, aussagekräftige Einblicke in vier zentrale Bereiche zu gewinnen: die Fahrzeugentwicklung nach Modelljahr, die geografische Verteilung nach Bundesstaat, die Markenperformance sowie die CAFV-Förderungsfähigkeit. Das Dashboard ermöglicht durch interaktive Filter (Stadt, Stromversorger, Elektrofahrzeugtyp) eine flexible und detaillierte Analyse.
 
-## 📸 Screenshots
+## 📸 Screenshot
 
 ![](1.png)
 
